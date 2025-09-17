@@ -4,11 +4,11 @@ A prompt-to-room planner CLI that generates structured room plans using Gemini A
 
 ## Packages Used
 
-**AI**: `@langchain/google-genai`, `@langchain/langgraph`, `langchain`, `zod`
+**AI**: `@langchain/google-genai`, `@langchain/langgraph`, `zod`
 
-**Database**: `drizzle-orm`, `drizzle-kit`, `better-sqlite3`
+**Database**: `drizzle-orm`, `better-sqlite3`
 
-**Utilities**: `dotenv`, `@paralleldrive/cuid2`, `tsx`, `typescript`
+**Utilities**: `dotenv`, `tsx`, `typescript`
 
 ## Environment
 
@@ -16,7 +16,6 @@ Create `.env` file:
 
 ```
 GOOGLE_API_KEY=your_google_genai_api_key
-DATABASE_URL=.data/rooms.sqlite  # optional, defaults to this
 ```
 
 ## Setup
