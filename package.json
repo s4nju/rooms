@@ -1,0 +1,44 @@
+{
+  "name": "@rooms/cli",
+  "version": "0.1.0",
+  "description": "Prompt-to-Room CLI with LangGraph + Drizzle",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:studio": "drizzle-kit studio --port 4983"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "rooms": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.5.1",
+    "drizzle-kit": "^0.31.4",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@langchain/google-genai": "^0.2.18",
+    "@langchain/langgraph": "^0.4.9",
+    "@langchain/openai": "^0.6.12",
+    "@paralleldrive/cuid2": "^2.2.2",
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^17.2.2",
+    "drizzle-orm": "^0.44.5",
+    "langchain": "^0.3.34",
+    "zod": "^3.25.76"
+  }
+}
